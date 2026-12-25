@@ -1,0 +1,13 @@
+{
+  "name": "swarm-it-loud",
+  "owner": {
+    "name": "William Jin"
+  },
+  "plugins": [
+    {
+      "name": "swarm-it-loud",
+      "source": "./",
+      "description": "Yell SWARM IT at Claude Code. The louder you yell, the more agents you get."
+    }
+  ]
+}

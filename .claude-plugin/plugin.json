@@ -1,0 +1,29 @@
+{
+  "name": "swarm-it-loud",
+  "version": "0.1.0",
+  "description": "Yell SWARM IT at Claude Code. The louder you yell, the more agents you get.",
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "maxAgents": {
+      "type": "number",
+      "title": "Max agents",
+      "description": "The most agents one yell can launch. ZERG IT always goes to this number.",
+      "default": 8,
+      "min": 2,
+      "max": 20
+    },
+    "locale": {
+      "type": "string",
+      "title": "Speech language",
+      "description": "Language you yell in, such as en-US or zh-CN.",
+      "default": "en-US"
+    }
+  },
+  "author": {
+    "name": "William Jin",
+    "url": "https://github.com/williamjinq"
+  },
+  "homepage": "https://github.com/williamjinq/swarm-it-loud",
+  "repository": "https://github.com/williamjinq/swarm-it-loud"
+}
